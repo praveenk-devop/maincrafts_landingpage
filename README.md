@@ -75,3 +75,7 @@ GitHub: [@praveenk-devop](https://github.com/praveenk-devop)
 ---
 
 *Developed as part of MainCrafts Internship – Task 1.*
+
+## 📸 Project Screenshot
+
+![MainCrafts Landing Page](screenshots/homepage.png)
